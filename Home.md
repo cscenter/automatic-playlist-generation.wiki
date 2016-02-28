@@ -18,4 +18,4 @@ User can skip current song if he didn't like it (WTF).
  - [StereoMood](https://soundcloud.com/stereomood) - old site is broken, so only old tracklists
  - Name Them!
 
-## [Meetings Minutes]()
+## [Meetings Minutes](https://github.com/cscenter/automatic-playlist-generation/wiki/Minutes)
