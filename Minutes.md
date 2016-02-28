@@ -1,0 +1,12 @@
+## February, 26, 2016
+ - Project introduction: problem formalization, organization, future plans
+ - Two variants for the result:
+  - recommendation script
+  - browser extension
+ - [Library choosing](https://github.com/cscenter/automatic-playlist-generation/wiki/Libraries)
+ - Share knowledge (article pdfs, site links, etc).
+ - Futher plans for the next week:
+  - All possible data sources
+  - Library analysis
+  - [Article search and investigation](https://github.com/cscenter/automatic-playlist-generation/wiki/Articles)
+ - How to measure the project quality? (WTF)
