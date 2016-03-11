@@ -40,11 +40,30 @@
 
 ### [Learning a Music Similarity measure on Automatic Annotations with Application to Playlist Generation (Linxing Xiao, Lie Lu, Frank Seide, Jie Zhou)](https://github.com/cscenter/automatic-playlist-generation/blob/master/Articles/Learning%20a%20Music%20Similarity%20measure%20on%20Automatic%20Annotations%20with%20Application%20to%20Playlist%20Generation%20(Linxing%20Xiao%2C%20Lie%20Lu%2C%20Frank%20Seide%2C%20Jie%20Zhou).pdf)
 #### Overview
+Authors introduced the learning similarity measuring technique with kernel-based similarity being optimized with **Non-Negative Quadratic Optimization** (which is mainly based on Gradient Projection)
 #### Features used
+Authors used annotation techniques from their previous work (Collective annotation of music from multiple semantic categories).
+ - Genre, 1-2 values from [Blues, Country, Electronica, Folk, Funk, Gospel, HardRock, Jazz, Pop, Punk, Rap, R&B, Rock-roll, SoftRock]
+ - Instrument, 1-5 values from [Acoustic Guitar, Acoustic Piano, Bass, Drum, Electric Guitar, Electric Piano, Harmonica, Horn, Organ, Percussion, Sax, String]
+ - Texture, 1-2 values from [Acoustic, Electric, Synthetic]
+ - Vocal, 1-2 values from [Group, Male, Female, None]
+ - Affective, 1 value from [Positive, Neutral, Negative]
+ - Arousal, 1 value from [Strong, Middle, Weak]
+ - Rhythm, 1 value from [Strong, Middle, Weak]
+ - Tempo, 1 value from [Fast, Moderato, Slow]
+ - Tonality, 1 value from [Major, Mixed, Minor]
+ - Production, 1 value from [Studio, Live]
 #### Learning method
+Kernel based similarity measure
 #### Playlist generation algorithm
+Rank each track with weighted sum of similarities
 #### Relevance to our needs
+Should use their previous work for feature extraction
 #### Useful references
+  - Z. Y. Duan, L. Lu, and C. S Zhang - "Collective annotation of music from multiple semantic categories" (feature extraction)
+  - K. Kaji, K. Hirata, and Nagao K. - "A music recommendation system based on annotations about listeners’ preferences and situations" (cousine measure as base line)
+  - E. Pampalk, S Dixon, and G. Widmer - "On the evaluation of perceptual similarity measures for music" (low-level song features)
+  - Other articles from references section regarding the mid-level music attributes
 
 ### [Learning to Embed Songs and Tags for Playlist Prediction (Shuo Chen, Joshua L. Moore, Thorsten Joachims, Douglas Turnbull)](https://github.com/cscenter/automatic-playlist-generation/blob/master/Articles/Learning%20to%20Embed%20Songs%20and%20Tags%20for%20Playlist%20Prediction%20(Shuo%20Chen%2C%20Joshua%20L.%20Moore%2C%20Thorsten%20Joachims%2C%20Douglas%20Turnbull).pdf)
 #### Overview
