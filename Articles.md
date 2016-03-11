@@ -52,7 +52,7 @@ Authors used annotation techniques from their previous work (Collective annotati
  - Rhythm, 1 value from [Strong, Middle, Weak]
  - Tempo, 1 value from [Fast, Moderato, Slow]
  - Tonality, 1 value from [Major, Mixed, Minor]
- - Production, 1 value from [Studio, Live]
+ - Production, 1 value from [Studio, Live]  
 #### Learning method
 Kernel based similarity measure
 #### Playlist generation algorithm
