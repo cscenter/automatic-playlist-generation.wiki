@@ -9,7 +9,7 @@
 #### Sample usage
 #### Data available to get by it
 
-### [Last.Fm](http://www.last.fm/ru/api/tos)
+### [Last.Fm](http://www.last.fm/ru/api/tos) with [pyLast](https://github.com/pylast/pylast)
 #### Overview
 Account Details:
 Application name	Audio Playlist creator
