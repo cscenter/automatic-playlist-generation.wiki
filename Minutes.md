@@ -10,3 +10,11 @@
   - Library analysis
   - [Article search and investigation](https://github.com/cscenter/automatic-playlist-generation/wiki/Articles)
  - How to measure the project quality? (WTF)
+
+## March, 4, 2016
+  - We should concentrate on feature extraction, not on learning method, as there are lots of working approaches
+  - What features are used in articles we've reviewed? Create a feature list page with comments
+  - How do we get & store the music libraries?
+  - Last.Fm API limitations investigation (Mikhail)
+  - Librosa histograms extraction (Natalia)
+  - Essentia histograms extraction (Mikhail) 
