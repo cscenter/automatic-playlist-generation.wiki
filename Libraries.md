@@ -11,6 +11,12 @@
 
 ### [Last.Fm](http://www.last.fm/ru/api/tos)
 #### Overview
+Account Details:
+Application name	Audio Playlist creator
+API key	659fe60cbfb39c0869bbcbbb597af55d
+Shared secret	7aa26a94a8f1be6b57afc347cd962901
+Registered to	VMAtm
+
 Last.Fm provides opportunity to gather overall information about artist, album or song with some extra data like top charts and so on.
 
 Limitation:
