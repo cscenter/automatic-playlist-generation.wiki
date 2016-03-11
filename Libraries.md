@@ -9,8 +9,10 @@
 #### Sample usage
 #### Data available to get by it
 
-### Last.Fm
+### [Last.Fm](http://www.last.fm/ru/api/tos)
 #### Overview
+Last.Fm provides opportunity to gather overall information about artist, album or song with some extra data like top charts and so on.
+
 Limitation:
 >> 4.4
 >> You will implement suitable caching in accordance with the HTTP headers sent with web service responses.
