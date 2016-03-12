@@ -48,7 +48,7 @@ Meta-learning phase is being done over a large set of existing playlists. Simila
 Kernel is being learned on large set of predefined playlists. First step is to compute the Gaussian statistics over a set of functions related to one's target. Secondly, one compute the estimation for the kernel parameters
 After learning the kernel and achieving the seed vector one computes the hyperparameter for noise, and after that the best-of-n tracks represents the playlist
 #### Relevance to our needs
-We are not using the existing playlists for learning
+We are not using the existing playlists for learning, and features were assigned by the editors.
 #### Useful references
   - T. Minka and R. Picard - Learning how to learn is learning with points sets (fitting the Gaussian Process)
 
