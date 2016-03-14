@@ -30,6 +30,11 @@ Limitation:
 
 ### [Echo Nest](http://the.echonest.com/solutions/) with [pyechonest](https://github.com/echonest/pyechonest)
 #### Overview
+Account Details:
+Your API Key: NFCDOO9T4ELPLZ9T3 
+Your Consumer Key: 6783e7191eeb7f4f9bfb7967dcbfbcc2 
+Your Shared Secret: kmITOGqnSmyMO43xgGHzzw
+
 API for determining some features of the song or artist.
 [Limitation](http://blog.echonest.com/post/15242456852/managing-your-api-rate-limit):
 > In general, non-commercial users of our API can expect a rate limit of around 120 calls per minute.
