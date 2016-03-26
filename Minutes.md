@@ -26,3 +26,11 @@
   - Get similar information from Last.FM
   - Get ID3 tags from mp3 file
   - Store data into JSON
+
+## March, 21, 2016
+  - Meeting time changed
+  - Still no data, unfortunately
+  - We need much more code and data :)
+  - Texts gather
+  - LDA for tags for songs
+  - Dataset exchange
