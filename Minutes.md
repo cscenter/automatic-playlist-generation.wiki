@@ -17,4 +17,12 @@
   - How do we get & store the music libraries?
   - Last.Fm API limitations investigation (Mikhail)
   - Librosa histograms extraction (Natalia)
-  - Essentia histograms extraction (Mikhail) 
+  - Essentia histograms extraction (Mikhail)
+
+## March, 11, 2016
+  - Text extraction should be more automatical, some samples for further investigation
+  - Still no data, unfortunately
+  - Split content-based calculation: Librosa vs Essentia
+  - Get similar information from Last.FM
+  - Get ID3 tags from mp3 file
+  - Store data into JSON
