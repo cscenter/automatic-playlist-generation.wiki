@@ -35,7 +35,7 @@
 
 Общее число плейлистов: 785; композиций: 65038.
 
-Пример плейлиста, метод `GET https://api.spotify.com/v1/users/{user_id}/playlists/{playlist_id}/tracks` категория Focus:
+Пример плейлиста, метод `GET https://api.spotify.com/v1/users/{user_id}/playlists/{playlist_id}/tracks` категория Focus:  
 Three Ralphs -- DJ Shadow  
 Sweat (Soulji Remix) -- Karma Fields  
 Bleed -- deadmau5  
