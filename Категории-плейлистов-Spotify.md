@@ -33,7 +33,7 @@
 * Kids 9 374
 * Gaming 39 4038
 
-Общее число плейлистов: 785; композиций: 65038.
+Общее число плейлистов с категориями: 785; композиций: 65038.
 
 Пример плейлиста, метод `GET https://api.spotify.com/v1/users/{user_id}/playlists/{playlist_id}/tracks` категория Focus:  
 Three Ralphs -- DJ Shadow  
