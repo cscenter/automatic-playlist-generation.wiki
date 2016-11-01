@@ -53,3 +53,5 @@ Land, Sea and Sky -- Keeno
 Cryptic -- Rezz  
 Listen to the Storm -- Puppet  
 и т.д.
+
+Если знать id пользователей, можно скачивать их плейлисты -- плейлисты по категориям от пользователя spotify.
