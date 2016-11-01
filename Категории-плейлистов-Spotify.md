@@ -1,4 +1,4 @@
-Все категории плейлистов со Spotify (метод `GET https://api.spotify.com/v1/browse/categories`). При запросе можно указывать страну и язык для сужения области запроса. По каждой категории можно получить список плейлистов через метод `GET https://api.spotify.com/v1/browse/categories/{category_id}/playlists` (страну и язык тоже можно указать), количество плейлистов и суммарное число песен указано в списке ниже:
+Все категории плейлистов со Spotify (метод `GET https://api.spotify.com/v1/browse/categories`). При запросе можно указывать страну и язык для сужения области запроса. По каждой категории можно получить список плейлистов через метод `GET https://api.spotify.com/v1/browse/categories/{category_id}/playlists` , https://developer.spotify.com/web-api/get-categorys-playlists/ (страну и язык тоже можно указать), количество плейлистов и суммарное число песен указано в списке ниже:
 
 * Top Lists 10 462
 * Mood 29 2597
@@ -54,4 +54,9 @@ Cryptic -- Rezz
 Listen to the Storm -- Puppet  
 и т.д.
 
-Если знать id пользователей, можно скачивать их плейлисты -- плейлисты по категориям выше от пользователя spotify.
+### Другие способы получения плейлистов Spotify
+
+* https://developer.spotify.com/web-api/get-list-users-playlists/ Если знать id пользователей, можно скачивать их плейлисты.
+*  https://developer.spotify.com/web-api/get-list-featured-playlists/ Подбор плейлистов по указанной стране и/или языку и/или дате. Можно набрать "утренних" и "вечерних" плейлистов в зависимости от времени, праздничных в зависимости от даты.
+* Кроме того, можно искать плейлисты по ключевому слову, отсылающему к описанию или названию плейлиста. Пример из документации:
+`curl -X GET "https://api.spotify.com/v1/search?q="doom metal"&type=playlist"`, https://developer.spotify.com/web-api/search-item/
