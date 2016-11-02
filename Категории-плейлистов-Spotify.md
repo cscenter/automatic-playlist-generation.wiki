@@ -59,4 +59,4 @@ Listen to the Storm -- Puppet
 * https://developer.spotify.com/web-api/get-list-users-playlists/ Если знать id пользователей, можно скачивать их плейлисты.
 *  https://developer.spotify.com/web-api/get-list-featured-playlists/ Подбор плейлистов по указанной стране и/или языку и/или дате. Можно набрать "утренних" и "вечерних" плейлистов в зависимости от времени, праздничных в зависимости от даты.
 * Кроме того, можно искать плейлисты по ключевому слову, отсылающему к описанию или названию плейлиста. Пример из документации:
-`curl -X GET "https://api.spotify.com/v1/search?q="doom metal"&type=playlist"`, https://developer.spotify.com/web-api/search-item/
+`curl -X GET "https://api.spotify.com/v1/search?q="doom metal"&type=playlist"`, https://developer.spotify.com/web-api/search-item/ Например, запрос по слову "celebrate" выдаёт 215 плейлистов.
