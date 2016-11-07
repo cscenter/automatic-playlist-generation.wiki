@@ -110,3 +110,31 @@
 
 
 Для сравнения результат для небольшого списка стилей рока -- http://audials.com/en/genres/rock_music.html:
+
+* 'emo': 3374, 
+* 'punk rock': 2741, 
+* 'indie rock': 2619, 
+* 'pop punk': 2297, 
+* 'alternative rock': 2096, 
+* 'hard rock': 1702, 
+* 'heavy metal': 1183, 
+* 'metalcore': 909, 
+* 'grunge': 874, 
+* 'soft rock': 854, 
+* 'new wave': 612, 
+* 'folk rock': 547, 
+* 'nu metal': 252, 
+* 'post punk': 236, 
+* 'garage rock': 122, 
+* 'britpop': 120, 
+* 'psychedelic rock': 105, 
+* 'surf music': 88, 
+* 'progressive rock': 73, 
+* 'post-grunge': 67, 
+* 'instrumental rock': 59, 
+* 'glam metal': 34, 
+* 'rapcore': 19, 
+* 'arena rock': 10, 
+* 'early british pop': 0
+
+Подозрительно много emo, если указать emo rock, получается 179 плейлистов -- это выглядит более правдоподобно.
