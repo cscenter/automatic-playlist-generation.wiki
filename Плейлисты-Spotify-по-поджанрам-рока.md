@@ -6,6 +6,8 @@
 
 ![](https://raw.githubusercontent.com/cscenter/automatic-playlist-generation/master/Pics/log_genres.png)
 
+Если брать 95% от общего числа использований, останутся поджанры, для которых не меньше 68 плейлистов. Если 99% -- то не меньше 13 плейлистов. Список тех жанров, для которых есть не менее 20 плейлистов:
+
 * 'pop rock': 4188, 
 * 'beat': 4055, 
 * 'emo': 3374, 
@@ -107,4 +109,4 @@
 * 'celtic punk': 20
 
 
-Для сравнения результат для небольшого списка стилей рока -- http://audials.com/en/genres/rock_music.html
+Для сравнения результат для небольшого списка стилей рока -- http://audials.com/en/genres/rock_music.html:
